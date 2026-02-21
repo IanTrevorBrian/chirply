@@ -1,0 +1,2530 @@
+Unity Editor version:    2020.3.49f1 (18249dd5551b)
+Branch:                  2020.3/release
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 15.7.3 (Build 24G419)
+Darwin version:          24.6.0
+Architecture:            x86_64
+Running under Rosetta:   NO
+Available memory:        8192 MB
+Using pre-set license
+Pro License: NO
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/MacOS/Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+/Users/macbookair/Developer/Game-development/Unity/chirply
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+50025
+Successfully changed project path to: /Users/macbookair/Developer/Game-development/Unity/chirply
+/Users/macbookair/Developer/Game-development/Unity/chirply
+Using Asset Import Pipeline V2.
+Player connection [140704611078400] Host "[IP] 192.168.100.33 [Port] 0 [Flags] 2 [Guid] 775652964 [EditorId] 775652964 [Version] 1048832 [Id] OSXEditor(0,MACBOOKs-MacBook-Air.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [140704611078400] Host "[IP] 192.168.100.33 [Port] 0 [Flags] 2 [Guid] 775652964 [EditorId] 775652964 [Version] 1048832 [Id] OSXEditor(0,MACBOOKs-MacBook-Air.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+Refreshing native plugins compatible for Editor in 22.57 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2020.3.49f1 (18249dd5551b)
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/macbookair/Developer/Game-development/Unity/chirply/Assets
+GfxDevice: creating device client; threaded=0
+2026-02-21 08:43:05.469 Unity[2383:190225] Color LCD preferred device: Intel(R) Iris(TM) Plus Graphics (low power)
+2026-02-21 08:43:05.469 Unity[2383:190225] Metal devices available: 1
+2026-02-21 08:43:05.469 Unity[2383:190225] 0: Intel(R) Iris(TM) Plus Graphics (low power)
+2026-02-21 08:43:05.469 Unity[2383:190225] Using device Intel(R) Iris(TM) Plus Graphics (low power)
+Initializing Metal device caps: Intel(R) Iris(TM) Plus Graphics
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = '/Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56383
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/2020.3.49f1/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001692 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 32.30 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.261 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1261ms)
+		BeginReloadAssembly (86ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (1ms)
+		EndReloadAssembly (1051ms)
+			LoadAssemblies (85ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (294ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (75ms)
+			SetupLoadedEditorAssemblies (498ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (14ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (32ms)
+				BeforeProcessingInitializeOnLoad (47ms)
+				ProcessInitializeOnLoadAttributes (251ms)
+				ProcessInitializeOnLoadMethodAttributes (153ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.001243 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 100.50 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  6.144 seconds
+Domain Reload Profiling:
+	ReloadAssembly (6146ms)
+		BeginReloadAssembly (689ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (18ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (253ms)
+		EndReloadAssembly (4744ms)
+			LoadAssemblies (248ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (1604ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (585ms)
+			SetupLoadedEditorAssemblies (830ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (36ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (101ms)
+				BeforeProcessingInitializeOnLoad (343ms)
+				ProcessInitializeOnLoadAttributes (303ms)
+				ProcessInitializeOnLoadMethodAttributes (45ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (3ms)
+Platform modules already initialized, skipping
+Validating Project structure ... 0.001650 seconds.
+Shader import version has changed; will reimport all shaders...
+Upgrading shader files ...0.000779 seconds.
+Application.AssetDatabase Initial Script Refresh Start
+RefreshInfo: InitialScriptRefreshV2(NoUpdateAssetOptions) scanfilter:  ... 1 filters
+RefreshProfiler: Total: 0.000ms
+Application.AssetDatabase Initial Script Refresh End
+Application.AssetDatabase.Refresh Start
+Application.AssetDatabase.Refresh End
+RefreshInfo: StopAssetImportingV2(ForceSynchronousImport) scanfilter: 
+RefreshProfiler: Total: 0.000ms
+Launching external process: /Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/Tools/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.05 seconds
+Initializing Unity extensions:
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/chirply.sln because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/chirply.sln:
+[C# Project]   004: Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Mathematics", "Unity.Mathematics.csproj", "{83966371-768C-DFF2-4CFE-AE817356CF24}"
+[C# Project]   005: EndProject
+[C# Project]   006: Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.2D.Animation.Triangle.Runtime", "Unity.2D.Animation.Triangle.Runtime.csproj", "{A0A6BA07-514E-6D64-0047-4BBBA9A31A81}"
+[C# Project]   007: EndProject
+[C# Project]   008: Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.2D.PixelPerfect", "Unity.2D.PixelPerfect.csproj", "{910CC198-B568-54AA-E64D-B51467530ADA}"
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/chirply.sln:
+[C# Project]   004: Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnityEngine.UI.Tests", "UnityEngine.UI.Tests.csproj", "{2554F9E0-3F4A-F910-63E7-FB369D9DDCD0}"
+[C# Project]   005: EndProject
+[C# Project]   006: Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.2D.PixelPerfect.Tests", "Unity.2D.PixelPerfect.Tests.csproj", "{45A72AA5-4315-7C16-FD3B-5EA6B1D4D938}"
+[C# Project]   007: EndProject
+[C# Project]   008: Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Mathematics", "Unity.Mathematics.csproj", "{83966371-768C-DFF2-4CFE-AE817356CF24}"
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Tests.csproj because it has changed
+[C# Project] First difference on line 638
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Tests.csproj:
+[C# Project]   638:   </ItemGroup>
+[C# Project]   639:   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+[C# Project]   640:   <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+[C# Project]   641:   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+[C# Project]   642:        Other similar extension points exist, see Microsoft.Common.targets.
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Tests.csproj:
+[C# Project]   638:     <ProjectReference Include="UnityEditor.UI.csproj">
+[C# Project]   639:       <Project>{F4AE1179-C037-9933-6A95-870C0FAB4F5F}</Project>
+[C# Project]   640:       <Name>UnityEditor.UI</Name>
+[C# Project]   641:       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+[C# Project]   642:     </ProjectReference>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.mathematics@1.1.0\Unity.Mathematics\float4.gen.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.mathematics@1.1.0\Unity.Mathematics\float3x2.gen.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.mathematics@1.1.0\Unity.Mathematics\Noise\cellular2x2.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.mathematics@1.1.0\Unity.Mathematics\bool3x4.gen.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.mathematics@1.1.0\Unity.Mathematics\int2.gen.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.mathematics\Unity.Mathematics\float4.gen.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.mathematics\Unity.Mathematics\float3x2.gen.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.mathematics\Unity.Mathematics\Noise\cellular2x2.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.mathematics\Unity.Mathematics\bool3x4.gen.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.mathematics\Unity.Mathematics\int2.gen.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEngine.UI.csproj because it has changed
+[C# Project] First difference on line 25
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEngine.UI.csproj:
+[C# Project]   025:     <DefineConstants>DEBUG;TRACE;UNITY_2020_3_49;UNITY_2020_3;UNITY_2020;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_UNET;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_COLLAB;ENABLE_CLOUD_SERVICES_COLLAB_SOFTLOCKS;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_NATIVE_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_MONO_BDWGC;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;PLATFORM_STANDALONE;PLATFORM_STANDALONE_OSX;UNITY_STANDALONE_OSX;UNITY_STANDALONE;ENABLE_GAMECENTER;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;ENABLE_SPATIALTRACKING;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;ENABLE_WEBSOCKET_HOST;ENABLE_MONO;NET_STANDARD_2_0;ENABLE_PROFILER;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_OSX;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;ENABLE_VSTU;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_LEGACY_INPUT_MANAGER;PACKAGE_PHYSICS2D;PACKAGE_ANIMATION;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER</DefineConstants>
+[C# Project]   026:     <ErrorReport>prompt</ErrorReport>
+[C# Project]   027:     <WarningLevel>4</WarningLevel>
+[C# Project]   028:     <NoWarn>0169</NoWarn>
+[C# Project]   029:     <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEngine.UI.csproj:
+[C# Project]   025:     <DefineConstants>DEBUG;TRACE;UNITY_2020_3_49;UNITY_2020_3;UNITY_2020;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_UNET;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_COLLAB;ENABLE_CLOUD_SERVICES_COLLAB_SOFTLOCKS;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_NATIVE_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_MONO_BDWGC;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;PLATFORM_STANDALONE;PLATFORM_STANDALONE_OSX;UNITY_STANDALONE_OSX;UNITY_STANDALONE;ENABLE_GAMECENTER;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;ENABLE_SPATIALTRACKING;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;ENABLE_WEBSOCKET_HOST;ENABLE_MONO;NET_STANDARD_2_0;ENABLE_PROFILER;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_OSX;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;ENABLE_VSTU;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_LEGACY_INPUT_MANAGER;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER</DefineConstants>
+[C# Project]   026:     <ErrorReport>prompt</ErrorReport>
+[C# Project]   027:     <WarningLevel>4</WarningLevel>
+[C# Project]   028:     <NoWarn>0169</NoWarn>
+[C# Project]   029:     <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Triangle.Runtime.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Triangle.Runtime.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Runtime\Triangle\Mesh.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Runtime\Triangle\Log.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Runtime\Triangle\NewLocation.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Runtime\Triangle\Voronoi\StandardVoronoi.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Runtime\Triangle\Tools\CuthillMcKee.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Triangle.Runtime.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.animation\Runtime\Triangle\Mesh.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.animation\Runtime\Triangle\Log.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.animation\Runtime\Triangle\NewLocation.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.animation\Runtime\Triangle\Voronoi\StandardVoronoi.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.animation\Runtime\Triangle\Tools\CuthillMcKee.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.pixel-perfect@4.0.1\Runtime\AssemblyInfo.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.pixel-perfect@4.0.1\Runtime\CinemachinePixelPerfect.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.pixel-perfect@4.0.1\Runtime\PixelPerfectCamera.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.pixel-perfect@4.0.1\Runtime\PixelPerfectCameraInternal.cs" />
+[C# Project]   063:     <None Include="Library\PackageCache\com.unity.2d.pixel-perfect@4.0.1\Runtime\Unity.2D.PixelPerfect.asmdef" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.pixel-perfect\Runtime\AssemblyInfo.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.pixel-perfect\Runtime\CinemachinePixelPerfect.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.pixel-perfect\Runtime\PixelPerfectCamera.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.pixel-perfect\Runtime\PixelPerfectCameraInternal.cs" />
+[C# Project]   063:     <None Include="Packages\com.unity.2d.pixel-perfect\Runtime\Unity.2D.PixelPerfect.asmdef" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Runtime.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Runtime.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Runtime\SpriteSkin.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Runtime\TransformAccessJob.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Runtime\NativeArrayHelper.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Runtime\Components.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Runtime\SpriteSkinBatch.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Runtime.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.animation\Runtime\SpriteSkin.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.animation\Runtime\TransformAccessJob.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.animation\Runtime\NativeArrayHelper.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.animation\Runtime\Components.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.animation\Runtime\SpriteSkinBatch.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.IK.Runtime.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.IK.Runtime.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\IK\Runtime\Solvers\FABRIK2D.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\IK\Runtime\CCDSolver2D.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\IK\Runtime\Solvers\CCD2D.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\IK\Runtime\IKChain2D.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\IK\Runtime\Solvers\Limb.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.IK.Runtime.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.animation\IK\Runtime\Solvers\FABRIK2D.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.animation\IK\Runtime\CCDSolver2D.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.animation\IK\Runtime\Solvers\CCD2D.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.animation\IK\Runtime\IKChain2D.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.animation\IK\Runtime\Solvers\Limb.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.Runtime.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.Runtime.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Runtime\AssemblyInfo.cs" />
+[C# Project]   060:     <None Include="Library\PackageCache\com.unity.2d.common@4.2.0\Runtime\Unity.2D.Common.Runtime.asmdef" />
+[C# Project]   061:     <Reference Include="UnityEngine">
+[C# Project]   062:       <HintPath>/Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
+[C# Project]   063:     </Reference>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.Runtime.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.common\Runtime\AssemblyInfo.cs" />
+[C# Project]   060:     <None Include="Packages\com.unity.2d.common\Runtime\Unity.2D.Common.Runtime.asmdef" />
+[C# Project]   061:     <Reference Include="UnityEngine">
+[C# Project]   062:       <HintPath>/Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
+[C# Project]   063:     </Reference>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.Runtime.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.Runtime.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.spriteshape@5.1.7\Runtime\External\LibTessDotNet\Tess.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.spriteshape@5.1.7\Runtime\UTess2D\Tessellator.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.spriteshape@5.1.7\Runtime\UTess2D\ArraySlice.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.spriteshape@5.1.7\Runtime\SpriteShapeGenerator.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.spriteshape@5.1.7\Runtime\SplineUtility.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.Runtime.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.spriteshape\Runtime\External\LibTessDotNet\Tess.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.spriteshape\Runtime\UTess2D\Tessellator.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.spriteshape\Runtime\UTess2D\ArraySlice.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.spriteshape\Runtime\SpriteShapeGenerator.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.spriteshape\Runtime\SplineUtility.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Assembly-CSharp.csproj because it has changed
+[C# Project] First difference on line 60
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Assembly-CSharp.csproj:
+[C# Project]   060:     <Compile Include="Assets\BirdScript.cs" />
+[C# Project]   061:     <Compile Include="Assets\PipeSpawnerScript.cs" />
+[C# Project]   062:     <Compile Include="Assets\LogicScript.cs" />
+[C# Project]   063:     <Reference Include="UnityEngine">
+[C# Project]   064:       <HintPath>/Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Assembly-CSharp.csproj:
+[C# Project]   060:     <Compile Include="Assets\LogicScript.cs" />
+[C# Project]   061:     <Compile Include="Assets\BirdScript.cs" />
+[C# Project]   062:     <Compile Include="Assets\PipeSpawnerScript.cs" />
+[C# Project]   063:     <Reference Include="UnityEngine">
+[C# Project]   064:       <HintPath>/Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.InternalAPIEngineBridge.001.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.InternalAPIEngineBridge.001.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Runtime\InternalBridge\InternalEngineBridge.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Runtime\InternalBridge\AssemblyInfo.cs" />
+[C# Project]   061:     <None Include="Library\PackageCache\com.unity.2d.common@4.2.0\Runtime\InternalBridge\InternalBridgeDef.asmdef" />
+[C# Project]   062:     <Reference Include="UnityEngine">
+[C# Project]   063:       <HintPath>/Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.InternalAPIEngineBridge.001.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.common\Runtime\InternalBridge\InternalEngineBridge.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.common\Runtime\InternalBridge\AssemblyInfo.cs" />
+[C# Project]   061:     <None Include="Packages\com.unity.2d.common\Runtime\InternalBridge\InternalBridgeDef.asmdef" />
+[C# Project]   062:     <Reference Include="UnityEngine">
+[C# Project]   063:       <HintPath>/Applications/Unity/Hub/Editor/2020.3.49f1/Unity.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.Tests.csproj because it has changed
+[C# Project] First difference on line 88
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.Tests.csproj:
+[C# Project]   088:     <Compile Include="Packages\com.unity.mathematics\Tests\Tests\Shared\TestFloat3.gen.cs" />
+[C# Project]   089:     <Compile Include="Packages\com.unity.mathematics\Tests\Tests\Shared\TestUint4x2.gen.cs" />
+[C# Project]   090:     <Compile Include="Packages\com.unity.mathematics\Tests\Tests\Shared\TestInt4x3.gen.cs" />
+[C# Project]   091:     <Compile Include="Packages\com.unity.mathematics\Tests\Tests\Shared\TestInt3.gen.cs" />
+[C# Project]   092:     <Compile Include="Packages\com.unity.mathematics\Tests\Tests\Shared\TestDouble4.gen.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.Tests.csproj:
+[C# Project]   088:     <Compile Include="Packages\com.unity.mathematics\Tests\Tests\Shared\TestUint4x2.gen.cs" />
+[C# Project]   089:     <Compile Include="Packages\com.unity.mathematics\Tests\Tests\Shared\TestFloat3.gen.cs" />
+[C# Project]   090:     <Compile Include="Packages\com.unity.mathematics\Tests\Tests\Shared\TestInt4x3.gen.cs" />
+[C# Project]   091:     <Compile Include="Packages\com.unity.mathematics\Tests\Tests\Shared\TestInt3.gen.cs" />
+[C# Project]   092:     <Compile Include="Packages\com.unity.mathematics\Tests\Tests\Shared\TestDouble4.gen.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/PsdPlugin.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/PsdPlugin.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.psdimporter@4.1.3\Editor\PSDPlugin\PsdFile\Compression\ZipPredict32Image.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.psdimporter@4.1.3\Editor\PSDPlugin\PDNWrapper\Document.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.psdimporter@4.1.3\Editor\PSDPlugin\PhotoShopFileType\PsdLoad.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.psdimporter@4.1.3\Editor\PSDPlugin\PsdFile\Layers\LayerInfo\LayerId.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.psdimporter@4.1.3\Editor\PSDPlugin\PDNWrapper\BitmapLayer.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/PsdPlugin.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.psdimporter\Editor\PSDPlugin\PsdFile\Compression\ZipPredict32Image.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.psdimporter\Editor\PSDPlugin\PDNWrapper\Document.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.psdimporter\Editor\PSDPlugin\PhotoShopFileType\PsdLoad.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.psdimporter\Editor\PSDPlugin\PsdFile\Layers\LayerInfo\LayerId.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.psdimporter\Editor\PSDPlugin\PDNWrapper\BitmapLayer.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.IK.Editor.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.IK.Editor.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\IK\Editor\IKGizmos.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\IK\Editor\IKEditorManager.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\IK\Editor\Inspectors\CCDSolver2DEditor.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\IK\Editor\Inspectors\IKManager2DEditor.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\IK\Editor\Inspectors\LimbSolver2DEditor.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.IK.Editor.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.animation\IK\Editor\IKGizmos.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.animation\IK\Editor\IKEditorManager.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.animation\IK\Editor\Inspectors\CCDSolver2DEditor.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.animation\IK\Editor\Inspectors\IKManager2DEditor.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.animation\IK\Editor\Inspectors\LimbSolver2DEditor.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEditor.UI.csproj because it has changed
+[C# Project] First difference on line 25
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEditor.UI.csproj:
+[C# Project]   025:     <DefineConstants>DEBUG;TRACE;UNITY_2020_3_49;UNITY_2020_3;UNITY_2020;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_UNET;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_COLLAB;ENABLE_CLOUD_SERVICES_COLLAB_SOFTLOCKS;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_NATIVE_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_MONO_BDWGC;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;PLATFORM_STANDALONE;PLATFORM_STANDALONE_OSX;UNITY_STANDALONE_OSX;UNITY_STANDALONE;ENABLE_GAMECENTER;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;ENABLE_SPATIALTRACKING;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;ENABLE_WEBSOCKET_HOST;ENABLE_MONO;NET_4_6;ENABLE_PROFILER;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_OSX;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;ENABLE_VSTU;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_LEGACY_INPUT_MANAGER;PACKAGE_PHYSICS2D;PACKAGE_ANIMATION;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;NET_STANDARD_2_0</DefineConstants>
+[C# Project]   026:     <ErrorReport>prompt</ErrorReport>
+[C# Project]   027:     <WarningLevel>4</WarningLevel>
+[C# Project]   028:     <NoWarn>0169</NoWarn>
+[C# Project]   029:     <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEditor.UI.csproj:
+[C# Project]   025:     <DefineConstants>DEBUG;TRACE;UNITY_2020_3_49;UNITY_2020_3;UNITY_2020;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_UNET;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_COLLAB;ENABLE_CLOUD_SERVICES_COLLAB_SOFTLOCKS;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_NATIVE_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_MONO_BDWGC;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;PLATFORM_STANDALONE;PLATFORM_STANDALONE_OSX;UNITY_STANDALONE_OSX;UNITY_STANDALONE;ENABLE_GAMECENTER;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;ENABLE_SPATIALTRACKING;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;ENABLE_WEBSOCKET_HOST;ENABLE_MONO;NET_4_6;ENABLE_PROFILER;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_OSX;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;ENABLE_VSTU;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_LEGACY_INPUT_MANAGER;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;NET_STANDARD_2_0</DefineConstants>
+[C# Project]   026:     <ErrorReport>prompt</ErrorReport>
+[C# Project]   027:     <WarningLevel>4</WarningLevel>
+[C# Project]   028:     <NoWarn>0169</NoWarn>
+[C# Project]   029:     <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Editor.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Editor.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Editor\SkinningModule\HorizontalToggleTools.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Editor\SkinningModule\SkinningCache\TransformCacheExtensions.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Editor\SkinningModule\VisibilityTool\BoneTreeViewModel.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Editor\SkinningModule\SpriteMeshData\EditableBoneWeight.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.animation@5.0.10\Editor\SkinningModule\IMGUI\ISkeletonView.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Editor.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.animation\Editor\SkinningModule\HorizontalToggleTools.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.animation\Editor\SkinningModule\SkinningCache\TransformCacheExtensions.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.animation\Editor\SkinningModule\VisibilityTool\BoneTreeViewModel.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.animation\Editor\SkinningModule\SpriteMeshData\EditableBoneWeight.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.animation\Editor\SkinningModule\IMGUI\ISkeletonView.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Psdimporter.Editor.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Psdimporter.Editor.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.psdimporter@4.1.3\Editor\AssemblyInfo.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.psdimporter@4.1.3\Editor\TexturePlatformSettingsModal.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.psdimporter@4.1.3\Editor\PSDImporter.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.psdimporter@4.1.3\Editor\Analytics.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.psdimporter@4.1.3\Editor\Tasks\ExtractLayerTask.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Psdimporter.Editor.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.psdimporter\Editor\AssemblyInfo.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.psdimporter\Editor\TexturePlatformSettingsModal.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.psdimporter\Editor\PSDImporter.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.psdimporter\Editor\Analytics.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.psdimporter\Editor\Tasks\ExtractLayerTask.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.Editor.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.Editor.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.spriteshape@5.1.7\Editor\AngleRangeView.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.spriteshape@5.1.7\Editor\SpriteShapeEditorGUI.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.spriteshape@5.1.7\Editor\ContextMenu.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.spriteshape@5.1.7\Editor\ObjectMenuCreation\AssetCreation.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.spriteshape@5.1.7\Editor\ObjectMenuCreation\GameObjectCreation.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.Editor.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.spriteshape\Editor\AngleRangeView.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.spriteshape\Editor\SpriteShapeEditorGUI.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.spriteshape\Editor\ContextMenu.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.spriteshape\Editor\ObjectMenuCreation\AssetCreation.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.spriteshape\Editor\ObjectMenuCreation\GameObjectCreation.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Path.Editor.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Path.Editor.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.path@4.0.2\Editor\EditablePath\EditablePathUtility.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.path@4.0.2\Editor\EditablePath\Snapping.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.path@4.0.2\Editor\EditorTool\PathComponentEditor.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.path@4.0.2\Editor\IMGUI\GUIFramework\GUIState.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.path@4.0.2\Editor\IMGUI\GUIFramework\IGUIState.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Path.Editor.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.path\Editor\EditablePath\EditablePathUtility.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.path\Editor\EditablePath\Snapping.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.path\Editor\EditorTool\PathComponentEditor.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.path\Editor\IMGUI\GUIFramework\GUIState.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.path\Editor\IMGUI\GUIFramework\IGUIState.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Tilemap.Editor.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Tilemap.Editor.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@1.0.0\Editor\GridPaintPaletteWindowPreferences.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@1.0.0\Editor\GridPaletteBrushes.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@1.0.0\Editor\TileUtility.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@1.0.0\Editor\EditorTools\PickingTool.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.tilemap@1.0.0\Editor\SceneViewGridManager.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Tilemap.Editor.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.tilemap\Editor\GridPaintPaletteWindowPreferences.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.tilemap\Editor\GridPaletteBrushes.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.tilemap\Editor\TileUtility.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.tilemap\Editor\EditorTools\PickingTool.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.tilemap\Editor\SceneViewGridManager.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Sprite.Editor.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Sprite.Editor.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.sprite@1.0.0\Editor\SpriteEditorModule\ISpriteEditorModule.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.sprite@1.0.0\Editor\Interface\ISpriteEditorDataProvider.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.sprite@1.0.0\Editor\Interface\IEvent.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.sprite@1.0.0\Editor\SpriteEditorModule\SpriteFrameModule\SpritePolygonModeModuleView.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.sprite@1.0.0\Editor\SpriteEditor\SpriteEditorHandles.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Sprite.Editor.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.sprite\Editor\SpriteEditorModule\ISpriteEditorModule.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.sprite\Editor\Interface\ISpriteEditorDataProvider.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.sprite\Editor\Interface\IEvent.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.sprite\Editor\SpriteEditorModule\SpriteFrameModule\SpritePolygonModeModuleView.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.sprite\Editor\SpriteEditor\SpriteEditorHandles.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.EditorTests.csproj because it has changed
+[C# Project] First difference on line 647
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.EditorTests.csproj:
+[C# Project]   647:   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+[C# Project]   648:   <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+[C# Project]   649:   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+[C# Project]   650:        Other similar extension points exist, see Microsoft.Common.targets.
+[C# Project]   651:   <Target Name="BeforeBuild">
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.EditorTests.csproj:
+[C# Project]   647:   <ItemGroup>
+[C# Project]   648:     <ProjectReference Include="UnityEditor.UI.csproj">
+[C# Project]   649:       <Project>{F4AE1179-C037-9933-6A95-870C0FAB4F5F}</Project>
+[C# Project]   650:       <Name>UnityEditor.UI</Name>
+[C# Project]   651:       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Editor.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Editor.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.pixel-perfect@4.0.1\Editor\PixelPerfectCameraEditor.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.pixel-perfect@4.0.1\Editor\CinemachinePixelPerfectEditor.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.pixel-perfect@4.0.1\Editor\ObjectMenuCreation\GameObjectCreation.cs" />
+[C# Project]   062:     <None Include="Library\PackageCache\com.unity.2d.pixel-perfect@4.0.1\Editor\Unity.2D.PixelPerfect.Editor.asmdef" />
+[C# Project]   063:     <Reference Include="UnityEngine">
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Editor.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.pixel-perfect\Editor\PixelPerfectCameraEditor.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.pixel-perfect\Editor\CinemachinePixelPerfectEditor.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.pixel-perfect\Editor\ObjectMenuCreation\GameObjectCreation.cs" />
+[C# Project]   062:     <None Include="Packages\com.unity.2d.pixel-perfect\Editor\Unity.2D.PixelPerfect.Editor.asmdef" />
+[C# Project]   063:     <Reference Include="UnityEngine">
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.InternalAPIEditorBridge.001.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.InternalAPIEditorBridge.001.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Editor\InternalBridge\AssemblyInfo.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Editor\InternalBridge\TexturePlatformSettings\TexturePlatformSettings.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Editor\InternalBridge\InternalEditorBridge.cs" />
+[C# Project]   062:     <None Include="Library\PackageCache\com.unity.2d.common@4.2.0\Editor\InternalBridge\InternalBridgeDef.asmdef" />
+[C# Project]   063:     <Reference Include="UnityEngine">
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.InternalAPIEditorBridge.001.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.common\Editor\InternalBridge\AssemblyInfo.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.common\Editor\InternalBridge\TexturePlatformSettings\TexturePlatformSettings.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.common\Editor\InternalBridge\InternalEditorBridge.cs" />
+[C# Project]   062:     <None Include="Packages\com.unity.2d.common\Editor\InternalBridge\InternalBridgeDef.asmdef" />
+[C# Project]   063:     <Reference Include="UnityEngine">
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Tilemap.Package.EditorTests.csproj because it has changed
+[C# Project] First difference on line 653
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Tilemap.Package.EditorTests.csproj:
+[C# Project]   653:   </ItemGroup>
+[C# Project]   654:   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+[C# Project]   655:   <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+[C# Project]   656:   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+[C# Project]   657:        Other similar extension points exist, see Microsoft.Common.targets.
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Tilemap.Package.EditorTests.csproj:
+[C# Project]   653:     <ProjectReference Include="UnityEditor.UI.csproj">
+[C# Project]   654:       <Project>{F4AE1179-C037-9933-6A95-870C0FAB4F5F}</Project>
+[C# Project]   655:       <Name>UnityEditor.UI</Name>
+[C# Project]   656:       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+[C# Project]   657:     </ProjectReference>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Psdimporter.EditorTests.csproj because it has changed
+[C# Project] First difference on line 673
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Psdimporter.EditorTests.csproj:
+[C# Project]   673:   </ItemGroup>
+[C# Project]   674:   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+[C# Project]   675:   <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+[C# Project]   676:   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+[C# Project]   677:        Other similar extension points exist, see Microsoft.Common.targets.
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Psdimporter.EditorTests.csproj:
+[C# Project]   673:     <ProjectReference Include="UnityEditor.UI.csproj">
+[C# Project]   674:       <Project>{F4AE1179-C037-9933-6A95-870C0FAB4F5F}</Project>
+[C# Project]   675:       <Name>UnityEditor.UI</Name>
+[C# Project]   676:       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+[C# Project]   677:     </ProjectReference>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.Editor.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.Editor.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Editor\ImagePacker\Jobs\FindTightRectJob.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Editor\TextureGenerator\TextureGeneratorHelper.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Editor\ImagePacker\ImagePacker.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Editor\AssemblyInfo.cs" />
+[C# Project]   063:     <Compile Include="Library\PackageCache\com.unity.2d.common@4.2.0\Editor\ImagePacker\ImagePackNode.cs" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.Editor.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.2d.common\Editor\ImagePacker\Jobs\FindTightRectJob.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.2d.common\Editor\TextureGenerator\TextureGeneratorHelper.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.2d.common\Editor\ImagePacker\ImagePacker.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.2d.common\Editor\AssemblyInfo.cs" />
+[C# Project]   063:     <Compile Include="Packages\com.unity.2d.common\Editor\ImagePacker\ImagePackNode.cs" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.Editor.csproj because it has changed
+[C# Project] First difference on line 59
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.Editor.csproj:
+[C# Project]   059:     <Compile Include="Library\PackageCache\com.unity.mathematics@1.1.0\Unity.Mathematics.Editor\PrimitiveVectorDrawer.cs" />
+[C# Project]   060:     <Compile Include="Library\PackageCache\com.unity.mathematics@1.1.0\Unity.Mathematics.Editor\MatrixDrawer.cs" />
+[C# Project]   061:     <Compile Include="Library\PackageCache\com.unity.mathematics@1.1.0\Unity.Mathematics.Editor\PostNormalizedVectorDrawer.cs" />
+[C# Project]   062:     <Compile Include="Library\PackageCache\com.unity.mathematics@1.1.0\Unity.Mathematics.Editor\QuaternionDrawer.cs" />
+[C# Project]   063:     <None Include="Library\PackageCache\com.unity.mathematics@1.1.0\Unity.Mathematics.Editor\Unity.Mathematics.Editor.asmdef" />
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.Editor.csproj:
+[C# Project]   059:     <Compile Include="Packages\com.unity.mathematics\Unity.Mathematics.Editor\PrimitiveVectorDrawer.cs" />
+[C# Project]   060:     <Compile Include="Packages\com.unity.mathematics\Unity.Mathematics.Editor\MatrixDrawer.cs" />
+[C# Project]   061:     <Compile Include="Packages\com.unity.mathematics\Unity.Mathematics.Editor\PostNormalizedVectorDrawer.cs" />
+[C# Project]   062:     <Compile Include="Packages\com.unity.mathematics\Unity.Mathematics.Editor\QuaternionDrawer.cs" />
+[C# Project]   063:     <None Include="Packages\com.unity.mathematics\Unity.Mathematics.Editor\Unity.Mathematics.Editor.asmdef" />
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Editor.Tests.csproj because it has changed
+[C# Project] First difference on line 654
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Editor.Tests.csproj:
+[C# Project]   654:   </ItemGroup>
+[C# Project]   655:   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+[C# Project]   656:   <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+[C# Project]   657:   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+[C# Project]   658:        Other similar extension points exist, see Microsoft.Common.targets.
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Editor.Tests.csproj:
+[C# Project]   654:     <ProjectReference Include="UnityEditor.UI.csproj">
+[C# Project]   655:       <Project>{F4AE1179-C037-9933-6A95-870C0FAB4F5F}</Project>
+[C# Project]   656:       <Name>UnityEditor.UI</Name>
+[C# Project]   657:       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+[C# Project]   658:     </ProjectReference>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.EditorTests.csproj because it has changed
+[C# Project] First difference on line 647
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.EditorTests.csproj:
+[C# Project]   647:   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+[C# Project]   648:   <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+[C# Project]   649:   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+[C# Project]   650:        Other similar extension points exist, see Microsoft.Common.targets.
+[C# Project]   651:   <Target Name="BeforeBuild">
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.EditorTests.csproj:
+[C# Project]   647:   <ItemGroup>
+[C# Project]   648:     <ProjectReference Include="UnityEditor.UI.csproj">
+[C# Project]   649:       <Project>{F4AE1179-C037-9933-6A95-870C0FAB4F5F}</Project>
+[C# Project]   650:       <Name>UnityEditor.UI</Name>
+[C# Project]   651:       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Sprite.Package.EditorTests.csproj because it has changed
+[C# Project] First difference on line 653
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Sprite.Package.EditorTests.csproj:
+[C# Project]   653:   </ItemGroup>
+[C# Project]   654:   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+[C# Project]   655:   <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+[C# Project]   656:   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+[C# Project]   657:        Other similar extension points exist, see Microsoft.Common.targets.
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Sprite.Package.EditorTests.csproj:
+[C# Project]   653:     <ProjectReference Include="UnityEditor.UI.csproj">
+[C# Project]   654:       <Project>{F4AE1179-C037-9933-6A95-870C0FAB4F5F}</Project>
+[C# Project]   655:       <Name>UnityEditor.UI</Name>
+[C# Project]   656:       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+[C# Project]   657:     </ProjectReference>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Path.Tests.csproj because it has changed
+[C# Project] First difference on line 647
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Path.Tests.csproj:
+[C# Project]   647:   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+[C# Project]   648:   <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+[C# Project]   649:   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+[C# Project]   650:        Other similar extension points exist, see Microsoft.Common.targets.
+[C# Project]   651:   <Target Name="BeforeBuild">
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Path.Tests.csproj:
+[C# Project]   647:   <ItemGroup>
+[C# Project]   648:     <ProjectReference Include="UnityEditor.UI.csproj">
+[C# Project]   649:       <Project>{F4AE1179-C037-9933-6A95-870C0FAB4F5F}</Project>
+[C# Project]   650:       <Name>UnityEditor.UI</Name>
+[C# Project]   651:       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.EditorTests.csproj because it has changed
+[C# Project] First difference on line 647
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.EditorTests.csproj:
+[C# Project]   647:   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+[C# Project]   648:   <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+[C# Project]   649:   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+[C# Project]   650:        Other similar extension points exist, see Microsoft.Common.targets.
+[C# Project]   651:   <Target Name="BeforeBuild">
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.EditorTests.csproj:
+[C# Project]   647:   <ItemGroup>
+[C# Project]   648:     <ProjectReference Include="UnityEditor.UI.csproj">
+[C# Project]   649:       <Project>{F4AE1179-C037-9933-6A95-870C0FAB4F5F}</Project>
+[C# Project]   650:       <Name>UnityEditor.UI</Name>
+[C# Project]   651:       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEngine.UI.Tests.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEngine.UI.Tests.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{7A955191-27B8-2C30-D249-387F6CED8A90}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEngine.UI.Tests.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Tests.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Tests.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{EEEC857C-E6B5-9A78-5071-287F9531FD97}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Tests.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{A4E4F1C5-22BE-BE2F-6915-9FB49193CBEC}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.Mathematics.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEngine.UI.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEngine.UI.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{95792378-6A93-BBC8-D695-1A85FA326285}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/UnityEngine.UI.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Triangle.Runtime.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Triangle.Runtime.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{449E6E76-7570-79D2-0E62-2C166D70C84E}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Triangle.Runtime.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{038D8C85-7575-D60F-6E34-272278B34D94}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.PixelPerfect.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Runtime.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Runtime.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{0C89325E-AA34-52F4-91DE-D16EA63D5651}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Animation.Runtime.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.IK.Runtime.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.IK.Runtime.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{74746F0F-5E21-272D-7602-E5544077FB85}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.IK.Runtime.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.Runtime.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.Runtime.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{C4534842-877C-4FD9-17B9-5031692D95E4}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.Common.Runtime.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.Runtime.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.Runtime.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{AD384A50-8680-1678-B292-4D31FFBA732C}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.2D.SpriteShape.Runtime.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Assembly-CSharp.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Assembly-CSharp.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{6066E543-6188-A440-E372-875A7F02E00F}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Assembly-CSharp.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project] Writing /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.InternalAPIEngineBridge.001.Player.csproj because it has changed
+[C# Project] First difference on line 4
+
+[C# Project] Current /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.InternalAPIEngineBridge.001.Player.csproj:
+[C# Project]   004:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   005:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+[C# Project]   006:     <ProductVersion>10.0.20506</ProductVersion>
+[C# Project]   007:     <SchemaVersion>2.0</SchemaVersion>
+[C# Project]   008:     <ProjectGuid>{01482C92-9044-0754-ECB4-1D6890FD7432}</ProjectGuid>
+
+[C# Project] New /Users/macbookair/Developer/Game-development/Unity/chirply/Unity.InternalAPIEngineBridge.001.Player.csproj:
+[C# Project]   004:     <LangVersion>latest</LangVersion>
+[C# Project]   005:   </PropertyGroup>
+[C# Project]   006:   <PropertyGroup>
+[C# Project]   007:     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+[C# Project]   008:     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+========================================================================
+Worker process is ready to serve import requests
+Refreshing native plugins compatible for Editor in 0.32 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 915 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 74.9 MB.
+System memory in use after: 74.2 MB.
+
+Unloading 72 unused Assets to reduce memory usage. Loaded Objects now: 1397.
+Total: 10.778766 ms (FindLiveObjects: 0.457550 ms CreateObjectMapping: 0.103418 ms MarkObjects: 6.997427 ms  DeleteObjects: 3.218152 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  path: Assets/LogicScript.cs
+  artifactKey: Guid(653c774f0495a4ab9bb45c3987bfdb2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LogicScript.cs using Guid(653c774f0495a4ab9bb45c3987bfdb2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f898763041e3701d0cb82c2a5bfbaac8') in 0.709105 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 220.610934 seconds.
+  path: Assets/LogicScript.cs
+  artifactKey: Guid(653c774f0495a4ab9bb45c3987bfdb2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LogicScript.cs using Guid(653c774f0495a4ab9bb45c3987bfdb2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '45b0b4ed7938f106f7ea843edaf1251f') in 0.057612 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000524 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.19 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.194 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1194ms)
+		BeginReloadAssembly (197ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (14ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (90ms)
+		EndReloadAssembly (890ms)
+			LoadAssemblies (79ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (359ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (52ms)
+			SetupLoadedEditorAssemblies (289ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (129ms)
+				ProcessInitializeOnLoadAttributes (135ms)
+				ProcessInitializeOnLoadMethodAttributes (17ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 904 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 76.3 MB.
+System memory in use after: 76.4 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1397.
+Total: 3.254606 ms (FindLiveObjects: 0.180904 ms CreateObjectMapping: 0.038874 ms MarkObjects: 2.996838 ms  DeleteObjects: 0.036873 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000922 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.30 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.436 seconds
+Domain Reload Profiling:
+	ReloadAssembly (2437ms)
+		BeginReloadAssembly (347ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (22ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (131ms)
+		EndReloadAssembly (1908ms)
+			LoadAssemblies (183ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (681ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (116ms)
+			SetupLoadedEditorAssemblies (659ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (12ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (303ms)
+				ProcessInitializeOnLoadAttributes (302ms)
+				ProcessInitializeOnLoadMethodAttributes (38ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (13ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.30 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 904 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 76.3 MB.
+System memory in use after: 76.4 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1397.
+Total: 4.979409 ms (FindLiveObjects: 0.133348 ms CreateObjectMapping: 0.060019 ms MarkObjects: 4.711399 ms  DeleteObjects: 0.072729 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000701 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.61 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  4.417 seconds
+Domain Reload Profiling:
+	ReloadAssembly (4419ms)
+		BeginReloadAssembly (513ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (46ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (188ms)
+		EndReloadAssembly (3538ms)
+			LoadAssemblies (245ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (1232ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (234ms)
+			SetupLoadedEditorAssemblies (1310ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (27ms)
+				SetLoadedEditorAssemblies (3ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (599ms)
+				ProcessInitializeOnLoadAttributes (608ms)
+				ProcessInitializeOnLoadMethodAttributes (64ms)
+				AfterProcessingInitializeOnLoad (7ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (23ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.41 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 904 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 76.3 MB.
+System memory in use after: 76.4 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1397.
+Total: 12.453793 ms (FindLiveObjects: 0.399634 ms CreateObjectMapping: 0.135502 ms MarkObjects: 11.855606 ms  DeleteObjects: 0.059491 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 355.426471 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '402c4d2db4244a4ccd974a48316a66b3') in 1.025832 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 11.948805 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '644f831d03945040b14a27614d56b5ba') in 0.048018 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 81.980009 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5010966ce85e9dda6ba80df13a8252cb') in 0.046931 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 4.575522 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f2ddb5e36fa3a3f31cb030f114dbeae2') in 0.018256 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 14.388170 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'da32121fcad040b6d2699b7dc82829b0') in 0.015872 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 5.872142 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a266dc005e0af08bbbd9573233fa1fb6') in 0.022616 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 2.402432 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e73a3253c26cda2c870fc35c84df12b0') in 0.018577 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 34.120518 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8cf3b5e9168ba51d0cc644826e57b4f0') in 0.020837 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 8.621215 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c29a02c4ba0e4aed70a64658623ff81a') in 0.015739 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 33.837050 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7ec963fc088e26f8532ca3c7d81d18cb') in 0.019301 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 6.053543 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd31b28a741ba00d234dd971421d62d45') in 0.018598 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 34.897953 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a19185865993b852508fa0ad4d64ff1b') in 0.019680 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 6.904837 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4da339079973ab21125301dafc35cbd3') in 0.019471 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 31.152745 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a2a23b7c07b24720e18c5ab1b8c7f4c2') in 0.025606 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 19.564121 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5a437cfcaeae42f476445286bae7bef6') in 0.028468 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000550 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.817 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1818ms)
+		BeginReloadAssembly (235ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (15ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (101ms)
+		EndReloadAssembly (1437ms)
+			LoadAssemblies (104ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (564ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (93ms)
+			SetupLoadedEditorAssemblies (432ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (175ms)
+				ProcessInitializeOnLoadAttributes (219ms)
+				ProcessInitializeOnLoadMethodAttributes (28ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (13ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.18 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 80.8 MB.
+System memory in use after: 80.9 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1405.
+Total: 2.791559 ms (FindLiveObjects: 0.379654 ms CreateObjectMapping: 0.074397 ms MarkObjects: 2.314601 ms  DeleteObjects: 0.021837 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 44.984011 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a3db2085b22be646c2ca116354c5d437') in 0.092476 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 12.207466 seconds.
+  path: Assets/PipeMidScript.cs
+  artifactKey: Guid(894f3a0600d454f4db7f7c44e9209c82) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/PipeMidScript.cs using Guid(894f3a0600d454f4db7f7c44e9209c82) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '73948842009f571d934a60ced5d25708') in 0.002784 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 2904.426014 seconds.
+  path: ProjectSettings/TagManager.asset
+  artifactKey: Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing ProjectSettings/TagManager.asset using Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '95df672b4aaba54310d34c83eef51bb8') in 0.149915 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 298.132523 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1ee652ca5875a6a5ac8776768df6e166') in 0.064298 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000355 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.25 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.835 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1837ms)
+		BeginReloadAssembly (431ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (43ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (202ms)
+		EndReloadAssembly (1263ms)
+			LoadAssemblies (147ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (517ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (69ms)
+			SetupLoadedEditorAssemblies (423ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (2ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (181ms)
+				ProcessInitializeOnLoadAttributes (209ms)
+				ProcessInitializeOnLoadMethodAttributes (23ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (8ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.29 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 1406.
+Total: 3.246023 ms (FindLiveObjects: 0.105837 ms CreateObjectMapping: 0.030419 ms MarkObjects: 3.071474 ms  DeleteObjects: 0.037026 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 12.821221 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '29dd18b8d8f57e1f8ee09f0f4174b22b') in 0.095508 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000308 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.18 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.040 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1040ms)
+		BeginReloadAssembly (196ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (7ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (52ms)
+		EndReloadAssembly (765ms)
+			LoadAssemblies (136ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (250ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (48ms)
+			SetupLoadedEditorAssemblies (276ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (128ms)
+				ProcessInitializeOnLoadAttributes (126ms)
+				ProcessInitializeOnLoadMethodAttributes (13ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1407.
+Total: 2.398983 ms (FindLiveObjects: 0.082247 ms CreateObjectMapping: 0.022789 ms MarkObjects: 2.274804 ms  DeleteObjects: 0.018030 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000337 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.329 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1330ms)
+		BeginReloadAssembly (265ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (17ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (85ms)
+		EndReloadAssembly (932ms)
+			LoadAssemblies (166ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (355ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (55ms)
+			SetupLoadedEditorAssemblies (290ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (138ms)
+				ProcessInitializeOnLoadAttributes (130ms)
+				ProcessInitializeOnLoadMethodAttributes (13ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (6ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.27 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1407.
+Total: 2.690569 ms (FindLiveObjects: 0.091804 ms CreateObjectMapping: 0.026045 ms MarkObjects: 2.548563 ms  DeleteObjects: 0.022634 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 313.472501 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '83477add117acd6b0e4f76175285ba33') in 0.099953 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000283 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.013 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1014ms)
+		BeginReloadAssembly (122ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (7ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (47ms)
+		EndReloadAssembly (815ms)
+			LoadAssemblies (54ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (274ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (57ms)
+			SetupLoadedEditorAssemblies (286ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (143ms)
+				ProcessInitializeOnLoadAttributes (122ms)
+				ProcessInitializeOnLoadMethodAttributes (12ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1408.
+Total: 2.287915 ms (FindLiveObjects: 0.084885 ms CreateObjectMapping: 0.026782 ms MarkObjects: 2.157141 ms  DeleteObjects: 0.018277 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000388 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.33 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.793 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1794ms)
+		BeginReloadAssembly (298ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (16ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (113ms)
+		EndReloadAssembly (1386ms)
+			LoadAssemblies (156ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (297ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (106ms)
+			SetupLoadedEditorAssemblies (600ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (16ms)
+				SetLoadedEditorAssemblies (2ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (281ms)
+				ProcessInitializeOnLoadAttributes (282ms)
+				ProcessInitializeOnLoadMethodAttributes (17ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (7ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.33 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1408.
+Total: 8.146644 ms (FindLiveObjects: 0.353140 ms CreateObjectMapping: 1.058719 ms MarkObjects: 6.665259 ms  DeleteObjects: 0.067774 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 335.527568 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9c26bfa2a1342b99796ea972de0c0c79') in 0.187565 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000287 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.36 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.790 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1791ms)
+		BeginReloadAssembly (149ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (8ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (63ms)
+		EndReloadAssembly (1530ms)
+			LoadAssemblies (66ms)
+			RebuildTransferFunctionScriptingTraits (1ms)
+			SetupTypeCache (522ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (126ms)
+			SetupLoadedEditorAssemblies (502ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (11ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (285ms)
+				ProcessInitializeOnLoadAttributes (188ms)
+				ProcessInitializeOnLoadMethodAttributes (14ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (6ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1409.
+Total: 2.739399 ms (FindLiveObjects: 0.085432 ms CreateObjectMapping: 0.026177 ms MarkObjects: 2.605750 ms  DeleteObjects: 0.020711 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000406 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.19 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.302 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1303ms)
+		BeginReloadAssembly (240ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (13ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (71ms)
+		EndReloadAssembly (968ms)
+			LoadAssemblies (162ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (337ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (61ms)
+			SetupLoadedEditorAssemblies (347ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (175ms)
+				ProcessInitializeOnLoadAttributes (149ms)
+				ProcessInitializeOnLoadMethodAttributes (14ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (6ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1409.
+Total: 3.288735 ms (FindLiveObjects: 0.092278 ms CreateObjectMapping: 0.028916 ms MarkObjects: 3.141879 ms  DeleteObjects: 0.024475 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 668.665144 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '034bdda31ff87cba0d6885d0d884ea4a') in 0.102719 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000245 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.19 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.239 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1240ms)
+		BeginReloadAssembly (143ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (9ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (57ms)
+		EndReloadAssembly (951ms)
+			LoadAssemblies (64ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (405ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (74ms)
+			SetupLoadedEditorAssemblies (268ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (126ms)
+				ProcessInitializeOnLoadAttributes (120ms)
+				ProcessInitializeOnLoadMethodAttributes (15ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.18 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1410.
+Total: 2.297779 ms (FindLiveObjects: 0.082765 ms CreateObjectMapping: 0.023818 ms MarkObjects: 2.170547 ms  DeleteObjects: 0.019832 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000257 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.18 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.925 seconds
+Domain Reload Profiling:
+	ReloadAssembly (926ms)
+		BeginReloadAssembly (145ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (7ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (67ms)
+		EndReloadAssembly (706ms)
+			LoadAssemblies (50ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (228ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (47ms)
+			SetupLoadedEditorAssemblies (272ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (127ms)
+				ProcessInitializeOnLoadAttributes (125ms)
+				ProcessInitializeOnLoadMethodAttributes (12ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1410.
+Total: 2.267284 ms (FindLiveObjects: 0.088421 ms CreateObjectMapping: 0.026924 ms MarkObjects: 2.133231 ms  DeleteObjects: 0.017924 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 153.944851 seconds.
+  path: Assets/Pipe.prefab
+  artifactKey: Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Pipe.prefab using Guid(44391bd2d240443358af594b5129c64e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c227ca30ff5a46edd4fbcaebfc3ffc56') in 0.086314 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000226 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.19 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.011 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1011ms)
+		BeginReloadAssembly (127ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (6ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (50ms)
+		EndReloadAssembly (803ms)
+			LoadAssemblies (57ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (285ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (50ms)
+			SetupLoadedEditorAssemblies (285ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (142ms)
+				ProcessInitializeOnLoadAttributes (123ms)
+				ProcessInitializeOnLoadMethodAttributes (12ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 2.264471 ms (FindLiveObjects: 0.083169 ms CreateObjectMapping: 0.021649 ms MarkObjects: 2.139996 ms  DeleteObjects: 0.018770 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000279 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.087 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1088ms)
+		BeginReloadAssembly (147ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (9ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (62ms)
+		EndReloadAssembly (861ms)
+			LoadAssemblies (58ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (311ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (69ms)
+			SetupLoadedEditorAssemblies (260ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (121ms)
+				ProcessInitializeOnLoadAttributes (116ms)
+				ProcessInitializeOnLoadMethodAttributes (13ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (6ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 2.289516 ms (FindLiveObjects: 0.087137 ms CreateObjectMapping: 0.027202 ms MarkObjects: 2.153772 ms  DeleteObjects: 0.020488 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000516 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.253 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1254ms)
+		BeginReloadAssembly (212ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (8ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (56ms)
+		EndReloadAssembly (965ms)
+			LoadAssemblies (153ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (279ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (65ms)
+			SetupLoadedEditorAssemblies (385ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (8ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (177ms)
+				ProcessInitializeOnLoadAttributes (178ms)
+				ProcessInitializeOnLoadMethodAttributes (18ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (7ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.18 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 2.522338 ms (FindLiveObjects: 0.117209 ms CreateObjectMapping: 0.038669 ms MarkObjects: 2.339491 ms  DeleteObjects: 0.025842 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000215 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.983 seconds
+Domain Reload Profiling:
+	ReloadAssembly (983ms)
+		BeginReloadAssembly (127ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (7ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (52ms)
+		EndReloadAssembly (771ms)
+			LoadAssemblies (54ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (281ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (50ms)
+			SetupLoadedEditorAssemblies (272ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (133ms)
+				ProcessInitializeOnLoadAttributes (117ms)
+				ProcessInitializeOnLoadMethodAttributes (13ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 2.606987 ms (FindLiveObjects: 0.083595 ms CreateObjectMapping: 0.041637 ms MarkObjects: 2.456864 ms  DeleteObjects: 0.023825 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000296 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.19 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.138 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1145ms)
+		BeginReloadAssembly (227ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (28ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (97ms)
+		EndReloadAssembly (811ms)
+			LoadAssemblies (81ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (312ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (51ms)
+			SetupLoadedEditorAssemblies (281ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (136ms)
+				ProcessInitializeOnLoadAttributes (122ms)
+				ProcessInitializeOnLoadMethodAttributes (13ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 2.999466 ms (FindLiveObjects: 0.082485 ms CreateObjectMapping: 0.023314 ms MarkObjects: 2.872497 ms  DeleteObjects: 0.020000 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000344 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.18 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.058 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1058ms)
+		BeginReloadAssembly (151ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (11ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (59ms)
+		EndReloadAssembly (812ms)
+			LoadAssemblies (64ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (304ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (54ms)
+			SetupLoadedEditorAssemblies (278ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (126ms)
+				ProcessInitializeOnLoadAttributes (131ms)
+				ProcessInitializeOnLoadMethodAttributes (12ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (6ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.18 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 2.311112 ms (FindLiveObjects: 0.083896 ms CreateObjectMapping: 0.024329 ms MarkObjects: 2.182757 ms  DeleteObjects: 0.019299 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000341 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.19 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.006 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1006ms)
+		BeginReloadAssembly (140ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (7ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (58ms)
+		EndReloadAssembly (786ms)
+			LoadAssemblies (62ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (296ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (46ms)
+			SetupLoadedEditorAssemblies (279ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (123ms)
+				ProcessInitializeOnLoadAttributes (136ms)
+				ProcessInitializeOnLoadMethodAttributes (13ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.18 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 2.335145 ms (FindLiveObjects: 0.083320 ms CreateObjectMapping: 0.024307 ms MarkObjects: 2.208141 ms  DeleteObjects: 0.018391 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000340 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.657 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1658ms)
+		BeginReloadAssembly (275ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (11ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (89ms)
+		EndReloadAssembly (1219ms)
+			LoadAssemblies (178ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (397ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (78ms)
+			SetupLoadedEditorAssemblies (471ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (194ms)
+				ProcessInitializeOnLoadAttributes (248ms)
+				ProcessInitializeOnLoadMethodAttributes (17ms)
+				AfterProcessingInitializeOnLoad (3ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (11ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 84.9 MB.
+System memory in use after: 85.0 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 3.255550 ms (FindLiveObjects: 0.150497 ms CreateObjectMapping: 0.033724 ms MarkObjects: 3.042413 ms  DeleteObjects: 0.027647 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000358 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.448 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1449ms)
+		BeginReloadAssembly (347ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (43ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (77ms)
+		EndReloadAssembly (969ms)
+			LoadAssemblies (128ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (289ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (158ms)
+			SetupLoadedEditorAssemblies (313ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (154ms)
+				ProcessInitializeOnLoadAttributes (136ms)
+				ProcessInitializeOnLoadMethodAttributes (13ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (6ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.18 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 85.0 MB.
+System memory in use after: 85.1 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 2.391657 ms (FindLiveObjects: 0.086780 ms CreateObjectMapping: 0.023376 ms MarkObjects: 2.259259 ms  DeleteObjects: 0.021264 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000261 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.27 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.968 seconds
+Domain Reload Profiling:
+	ReloadAssembly (968ms)
+		BeginReloadAssembly (132ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (7ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (52ms)
+		EndReloadAssembly (759ms)
+			LoadAssemblies (58ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (266ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (47ms)
+			SetupLoadedEditorAssemblies (284ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (128ms)
+				ProcessInitializeOnLoadAttributes (134ms)
+				ProcessInitializeOnLoadMethodAttributes (13ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (6ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 85.0 MB.
+System memory in use after: 85.1 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 2.289529 ms (FindLiveObjects: 0.086505 ms CreateObjectMapping: 0.026931 ms MarkObjects: 2.154116 ms  DeleteObjects: 0.021224 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000350 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.864 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1865ms)
+		BeginReloadAssembly (332ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (26ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (131ms)
+		EndReloadAssembly (1285ms)
+			LoadAssemblies (172ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (539ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (78ms)
+			SetupLoadedEditorAssemblies (360ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (9ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (179ms)
+				ProcessInitializeOnLoadAttributes (153ms)
+				ProcessInitializeOnLoadMethodAttributes (16ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (12ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.31 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 85.0 MB.
+System memory in use after: 85.1 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 5.352651 ms (FindLiveObjects: 0.159116 ms CreateObjectMapping: 0.054026 ms MarkObjects: 5.106275 ms  DeleteObjects: 0.031387 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000237 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.061 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1061ms)
+		BeginReloadAssembly (141ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (9ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (54ms)
+		EndReloadAssembly (825ms)
+			LoadAssemblies (64ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (322ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (56ms)
+			SetupLoadedEditorAssemblies (268ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (5ms)
+				SetLoadedEditorAssemblies (2ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (126ms)
+				ProcessInitializeOnLoadAttributes (118ms)
+				ProcessInitializeOnLoadMethodAttributes (15ms)
+				AfterProcessingInitializeOnLoad (2ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 85.0 MB.
+System memory in use after: 85.1 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 2.322816 ms (FindLiveObjects: 0.084748 ms CreateObjectMapping: 0.028572 ms MarkObjects: 2.188571 ms  DeleteObjects: 0.019932 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.007595 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.669 seconds
+Domain Reload Profiling:
+	ReloadAssembly (2670ms)
+		BeginReloadAssembly (556ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (19ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (96ms)
+		EndReloadAssembly (1959ms)
+			LoadAssemblies (449ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (696ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (145ms)
+			SetupLoadedEditorAssemblies (665ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (9ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (401ms)
+				ProcessInitializeOnLoadAttributes (231ms)
+				ProcessInitializeOnLoadMethodAttributes (20ms)
+				AfterProcessingInitializeOnLoad (3ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (13ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 905 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 85.0 MB.
+System memory in use after: 85.1 MB.
+
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 1411.
+Total: 3.090390 ms (FindLiveObjects: 0.108774 ms CreateObjectMapping: 0.034702 ms MarkObjects: 2.922875 ms  DeleteObjects: 0.022792 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 

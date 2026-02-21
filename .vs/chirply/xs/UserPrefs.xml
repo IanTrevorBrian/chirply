@@ -1,0 +1,25 @@
+﻿<Properties StartupConfiguration="{6B8BC90E-8EC6-7E22-390D-DE8AC019A663}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/BirdScript.cs">
+    <Files>
+      <File FileName="Assets/BirdScript.cs" Line="22" Column="59" />
+      <File FileName="Assets/PipeMoveScript.cs" Line="23" Column="39" />
+      <File FileName="Assets/PipeSpawnerScript.cs" Line="10" Column="36" />
+      <File FileName="Assets/LogicScript.cs" Line="26" Column="40" />
+      <File FileName="Assets/PipeMidScript.cs" Line="12" Column="9" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="chirply" expanded="True" selected="True" />
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="ea867c5f-ee73-42ff-810e-86f34fea9ea9" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
